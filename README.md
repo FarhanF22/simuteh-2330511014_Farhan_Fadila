@@ -74,9 +74,11 @@ simuteh-2330511014_Farhan_Fadila/
 │   ├── B3_histogram.ipynb
 │   ├── B4_penapisan.ipynb
 │   ├── B5_praproses.ipynb
-│   └── P5_tepi.ipynb
+│   ├── P5_tepi.ipynb
+│   └── P6_morfologi.ipynb
 │
 ├── src/
+│    ├── bercak.py
 │   ├── buat_dataset_sintetis.py
 │   ├── praproses.py
 │   ├── utils_cv.py
@@ -84,10 +86,12 @@ simuteh-2330511014_Farhan_Fadila/
 │
 ├── Laporan/
 │   ├── Laporan_EvalP1-2330511014_Farhan_Fadila.pdf
+│   └──Laporan_p5-p6-2330511014_Farhan_Fadila.pdf
 │   └── Slide_EvalP1-4_2330511014_Farhan_Fadila.pptx
+│   └── Slide_p5-p6_2330511014_Farhan_Fadila.pptx
 │
 ├── requirements.txt
-├── README.md
+└── README.md
 
 ```
 
